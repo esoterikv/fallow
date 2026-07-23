@@ -18,6 +18,12 @@ You can build dependency and append it to your local .m2 directory, by using: `.
 Fallow in action:
 [Checkout demo](/fallow-demo)
 
+### Development
+
+Build the project: `./gradlew build`
+
+Run the tests: `./gradlew test`
+
 ---
 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=vanqure.fallow)
