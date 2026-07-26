@@ -4,6 +4,7 @@ wisp = "1.0.1-SNAPSHOT"
 jnats = "2.21.5"
 lettuce = "6.8.1.RELEASE"
 jackson = "2.20.0"
+junit = "5.11.4"
 
 [libraries]
 jetbrains-annotations = { module = "org.jetbrains:annotations", version.ref = "annotations" }
@@ -11,3 +12,4 @@ wisp = { module = "io.github.wisp:wisp", version.ref = "wisp" }
 jnats = { module = "io.nats:jnats", version.ref = "jnats" }
 lettuce-core = { module = "io.lettuce:lettuce-core", version.ref = "lettuce" }
 jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+junit-jupiter = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit" }
