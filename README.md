@@ -16,9 +16,9 @@ An experimental messaging framework, designed for elegant and efficient communic
 - **fallow-broker-common**: Defines the `PacketBroker` interface (publish, request/response, subscribe) and its exceptions.
 - **fallow-broker-nats**: `PacketBroker` implementation over a NATS connection, built on the Wisp event bus.
 - **fallow-broker-redis**: `PacketBroker` implementation over Redis pub/sub (via Lettuce), built on the Wisp event bus.
-- **fallow-demo-shared**: Shared demo packet types (broadcast and master/slave request/response) and their subscribers.
-- **fallow-demo-server**: Demo server that subscribes to broadcast/request topics over Redis and publishes a broadcast message.
-- **fallow-demo-client**: Demo client that sends a request to the demo server and publishes a broadcast message over Redis.
+- **fallow-demo:fallow-demo-shared**: Shared demo packet types (broadcast and master/slave request/response) and their subscribers.
+- **fallow-demo:fallow-demo-server**: Demo server that subscribes to broadcast/request topics over Redis and publishes a broadcast message.
+- **fallow-demo:fallow-demo-client**: Demo client that sends a request to the demo server and publishes a broadcast message over Redis.
 
 ### Get started
 
