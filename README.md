@@ -9,6 +9,17 @@ An experimental messaging framework, designed for elegant and efficient communic
 - **Built on [Wisp](https://github.com/vanqure/wisp)**: Minimal, high-performance event bus powering Fallow’s internals.
 - **Simple & Expressive**: Clean annotations and subscribers, no boilerplate.
 
+### Modules
+
+- **fallow-codec-common**: Defines the `Packet` base type and the `PacketCodec` interface for serializing/deserializing packets.
+- **fallow-codec-jackson**: `PacketCodec` implementation backed by Jackson's `ObjectMapper`.
+- **fallow-broker-common**: Defines the `PacketBroker` interface (publish, request/response, subscribe) and its exceptions.
+- **fallow-broker-nats**: `PacketBroker` implementation over a NATS connection, built on the Wisp event bus.
+- **fallow-broker-redis**: `PacketBroker` implementation over Redis pub/sub (via Lettuce), built on the Wisp event bus.
+- **fallow-demo-shared**: Shared demo packet types (broadcast and master/slave request/response) and their subscribers.
+- **fallow-demo-server**: Demo server that subscribes to broadcast/request topics over Redis and publishes a broadcast message.
+- **fallow-demo-client**: Demo client that sends a request to the demo server and publishes a broadcast message over Redis.
+
 ### Get started
 
 You can build dependency and append it to your local .m2 directory, by using: `./gradlew publishToMavenLocal`
