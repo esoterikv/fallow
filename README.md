@@ -11,6 +11,8 @@ An experimental messaging framework, designed for elegant and efficient communic
 
 ### Modules
 
+A project depends on `fallow-codec-common` plus one codec implementation (e.g. `fallow-codec-jackson`, or your own), and on `fallow-broker-common` plus one broker implementation (`fallow-broker-nats` or `fallow-broker-redis`) — not both brokers at once. The `fallow-demo` modules are a runnable example, not something to depend on.
+
 - **fallow-codec-common**: Defines the `Packet` base type and the `PacketCodec` interface for serializing/deserializing packets.
 - **fallow-codec-jackson**: `PacketCodec` implementation backed by Jackson's `ObjectMapper`.
 - **fallow-broker-common**: Defines the `PacketBroker` interface (publish, request/response, subscribe) and its exceptions.
